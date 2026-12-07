@@ -8,14 +8,14 @@
   "categories": [
     {
       "key": "solution-design",
-      "label": "Solution Design & Architecture",
+      "label": "Solution Design and Architecture",
       "shortLabel": "Solution Design",
       "icon": "🏗️",
-      "weight": 0.17
+      "weight": 0.18
     },
     {
       "key": "models-context",
-      "label": "Claude Models, Prompting & Context Engineering",
+      "label": "Claude Models, Prompting, and Context Engineering",
       "shortLabel": "Models & Prompting",
       "icon": "🧠",
       "weight": 0.13
@@ -25,42 +25,42 @@
       "label": "Integration",
       "shortLabel": "Integration",
       "icon": "🔌",
-      "weight": 0.19
+      "weight": 0.21
     },
     {
       "key": "evaluation-testing",
-      "label": "Evaluation, Testing & Optimization",
+      "label": "Evaluation, Testing, and Optimization",
       "shortLabel": "Eval & Testing",
       "icon": "📊",
-      "weight": 0.16
+      "weight": 0.17
     },
     {
       "key": "governance-risk",
-      "label": "Governance, Safety & Risk Management",
+      "label": "Governance, Safety, and Risk Management",
       "shortLabel": "Governance",
       "icon": "🛡️",
-      "weight": 0.14
+      "weight": 0.16
     },
     {
       "key": "stakeholder-lifecycle",
-      "label": "Stakeholder Communication & Lifecycle Management",
+      "label": "Stakeholder Communication and Lifecycle Management",
       "shortLabel": "Stakeholder",
       "icon": "🤝",
-      "weight": 0.14
+      "weight": 0.07
     },
     {
       "key": "developer-enablement",
-      "label": "Developer Productivity & Operational Enablement",
+      "label": "Developer Productivity and Operational Enablement",
       "shortLabel": "Dev Enablement",
       "icon": "⚙️",
-      "weight": 0.07
+      "weight": 0.08
     }
   ],
   "exam": {
     "label": "CCAR-P exam",
     "passPct": 72,
     "scaled": true,
-    "questionCount": 63
+    "questionCount": 70
   },
   "papersLabel": "Practice exams",
   "papers": [
@@ -73,14 +73,14 @@
   "sources": [
     {
       "label": "Original",
-      "name": "Hand-authored (200)",
-      "blurb": "Written for this pack against the objectives in Anthropic's public CCAR-P exam guide v1.0 and Anthropic's public docs. Not drawn from the live exam.",
-      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf"
+      "name": "Hand-authored (187)",
+      "blurb": "Written for this pack against the objectives in Anthropic's public CCAR-P exam guide and Anthropic's public docs, and weighted to the guide in effect from 7 December 2026 (v1.1). Not drawn from the live exam.",
+      "url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf"
     },
     {
       "label": "Purcell",
       "name": "CCAR-P Practice Question Set, 2nd ed. (63)",
-      "blurb": "The paper \"CCAR-P practice exam\": Matthew Purcell's practice set, written against the public exam guide, CC BY-NC 4.0. All 63 questions, including his 20 matching items.",
+      "blurb": "The paper \"CCAR-P practice exam\": Matthew Purcell's practice set, written against the earlier public exam guide (v1.0, 63 items), CC BY-NC 4.0. All 63 questions, including his 20 matching items.",
       "url": "https://www.linkedin.com/posts/purcellmatthew_ccar-p-practice-exam-question-set-ugcPost-7522215192798142464-zF9t/"
     }
   ],
