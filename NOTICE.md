@@ -7,7 +7,9 @@ written for this pack. Each question's `source` is `original` and its
 `sourceRef` points at the document the question was written against:
 Anthropic's public *Claude Certified Architect – Professional Exam Guide*
 (v1.0, July 2026), which lists the seven content domains, their weights,
-and the objectives each domain measures. The questions test those
+and the objectives each domain measures. The domain weights in
+`pack.json`, and which questions the bank keeps in each domain, follow
+v1.1 of the same guide (effective 7 December 2026). The questions test those
 objectives with scenarios, options and rationales of our own; none are
 drawn from the live exam, which is under NDA, and none reproduce the
 guide's three sample items. Where a question turns on a product

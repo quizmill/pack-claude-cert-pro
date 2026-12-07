@@ -196,3 +196,45 @@ each one to the guide objective it tests.
 | 7 | Configure Claude tools for teams | d7-08, d7-09, d7-11 |
 | 7 | AI-assisted developer workflows | d7-10, d7-13, d7-14 |
 | 7 | Debugging and operational issue resolution | d7-12 |
+
+## Exam guide v1.1 (2026-12-07)
+
+Everything above maps the bank to exam guide v1.0. Guide v1.1, in effect
+from 7 December 2026, keeps the seven domains, reweights them (18 / 13 /
+21 / 17 / 16 / 7 / 8) and rewrites the objectives as 39 named skills.
+The bank was re-cut to it without writing new questions:
+
+| Change | Questions |
+|---|---|
+| Kept in domain 6, by v1.1 skill: unsupportable commitments in requirements and SLAs | d6-04, d6-11, d6-18, d6-19, d6-22, d6-23, d6-31 |
+| Kept in domain 6: architecture decision records and communicating the trade-off | d6-03, d6-09, d6-21 |
+| Kept in domain 6: operational handoff completeness | d6-05, d6-10, d6-27, d6-28 |
+| Moved to domain 4 (model version migration); id unchanged | d6-26 |
+| Retired: lifecycle-phase naming, reporting and feedback practice, stakeholder mapping, scope and change control, which v1.1 does not list under domain 6 | d6-02, d6-06, d6-07, d6-12, d6-13, d6-15, d6-16, d6-17, d6-20, d6-24, d6-25, d6-29, d6-30 |
+
+The bank is now 187 questions, split 34 / 26 / 38 / 33 / 28 / 14 / 14,
+within a point of the v1.1 weights in every domain. The retired
+questions are in git history (the commit that added this section).
+
+Skills v1.1 names that the bank covers thinly or not at all (checked by
+searching stems and options for the terms the guide uses), and the
+number of questions that would bring each domain to its exact share of
+200:
+
+| Domain | To add | v1.1 skills to aim at |
+|---|---|---|
+| 1 | 2 | Deployment surface and agent runtime selection (Anthropic API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry; Messages API loop, Agent SDK or headless Claude Code, Claude Managed Agents); task delegation between Claude and humans |
+| 3 | 4 | Production reliability controls (rate-limit handling, retry and backoff, idempotency, fallback routing; only d3-32 today); retrieval architecture selection including agentic search and contextual retrieval |
+| 4 | 1 | LLM-as-judge design and bias (position, verbosity, self-preference, judge drift); trials per case in experimental design |
+| 5 | 4 | Prompt injection surface and controls (MCP server responses, third-party Skills); risk assessment and ranking (token and quota exhaustion, supply chain); architectural controls for a compliance obligation |
+| 7 | 2 | Packaging and distributing Claude Code workflows (plugins, marketplace, managed settings); permission modes, hooks and headless operation |
+
+Domain 2 is at its share already, but its v1.1 skill on context
+lifecycle (context editing, the memory tool, compaction) has no
+question yet; one could replace a weaker domain 2 item.
+
+v1.1 no longer names GDPR, HIPAA or FedRAMP; it asks for architectural
+controls against "a stated compliance obligation". The domain 5
+questions that name a regulation (d5-02, d5-10, d5-16, d5-26) still
+test such a control and stay, to be re-read when the new questions are
+written.
